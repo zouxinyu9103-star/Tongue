@@ -1,0 +1,30 @@
+/root/miniconda3/lib/python3.10/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (1.26.13) or chardet (7.4.3)/charset_normalizer (2.0.4) doesn't match a supported version!
+  warnings.warn(
+============================================================
+MHSA 集成 v3 — 两阶段微调 (freeze→unfreeze)
+  Stage1: 冻结backbone 15ep (lr=1e-3)
+  Stage2: 解冻全网 30ep (bb=1e-5, head=5e-5)
+  3×5折 | 5 seed集成
+============================================================
+Device: cuda
+
+数据: 277 张
+  心: 92 张
+  肝: 31 张
+  脾: 93 张
+  肺: 25 张
+  肾: 36 张
+
+============================================================
+重复 1/3 (split seed=7)
+
+  Fold 1/5 | Train:181 Val:40 Test:56
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test — Soft: 0.3393 | Hard: 0.3393
+
+  Fold 2/5 | Train:181 Val:40 Test:56
+      Seed 42 ✓

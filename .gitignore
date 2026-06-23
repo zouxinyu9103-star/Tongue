@@ -1,0 +1,39 @@
+# ===== 数据集（大量大图，体积过大）=====
+dataset/
+dataset-2/
+dataset_clean/
+dataset_no_text/
+
+# ===== 第三方仓库（cshan-github/TongueSAM，含大权重）=====
+TongueSAM/
+
+# ===== 模型权重 =====
+*.pth
+*.pt
+*.aria2
+*.tmp
+*.GitHub_Raw.tmp
+
+# ===== 大压缩包 =====
+*.tar.gz
+*.zip
+
+# ===== 可视化/检查图（大量截图，可复现）=====
+*.jpg
+*.jpeg
+*.png
+*.bmp
+visualization/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ===== 输出目录 =====
+attn_honest/
+attn_v2/
+attn_v3/
+
+# ===== Claude Code 本地配置 =====
+.claude/

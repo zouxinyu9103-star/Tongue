@@ -1,0 +1,220 @@
+/root/miniconda3/lib/python3.10/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (1.26.13) or chardet (7.4.3)/charset_normalizer (2.0.4) doesn't match a supported version!
+  warnings.warn(
+============================================================
+MHSA 集成 — 诚实评估版 (Repeated 5-Fold CV)
+  重复 3 次 × 5 折 = 15 轮训练
+  每轮训练 5 个seed的模型 → 集成
+============================================================
+Device: cuda
+
+数据: 277 张
+  心: 92 张
+  肝: 31 张
+  脾: 93 张
+  肺: 25 张
+  肾: 36 张
+
+============================================================
+重复 1/3 (split seed=7)
+============================================================
+
+  Fold 1/5 | Outer train: 221 | Test: 56
+    Inner train: 181 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.3571 | Soft: 0.3393
+
+  Fold 2/5 | Outer train: 221 | Test: 56
+    Inner train: 181 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.5179 | Soft: 0.5179
+
+  Fold 3/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.5455 | Soft: 0.5636
+
+  Fold 4/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.4545 | Soft: 0.4727
+
+  Fold 5/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.5091 | Soft: 0.5091
+
+============================================================
+重复 2/3 (split seed=1007)
+============================================================
+
+  Fold 1/5 | Outer train: 221 | Test: 56
+    Inner train: 181 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.4643 | Soft: 0.5179
+
+  Fold 2/5 | Outer train: 221 | Test: 56
+    Inner train: 181 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.5357 | Soft: 0.4464
+
+  Fold 3/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.5091 | Soft: 0.4909
+
+  Fold 4/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.3636 | Soft: 0.4364
+
+  Fold 5/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.5273 | Soft: 0.5636
+
+============================================================
+重复 3/3 (split seed=2007)
+============================================================
+
+  Fold 1/5 | Outer train: 221 | Test: 56
+    Inner train: 181 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.6071 | Soft: 0.5893
+
+  Fold 2/5 | Outer train: 221 | Test: 56
+    Inner train: 181 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.4821 | Soft: 0.4286
+
+  Fold 3/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.4364 | Soft: 0.4364
+
+  Fold 4/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.5091 | Soft: 0.5091
+
+  Fold 5/5 | Outer train: 222 | Test: 55
+    Inner train: 182 | Val(选epoch): 40
+      Seed 42 ✓
+      Seed 123 ✓
+      Seed 456 ✓
+      Seed 789 ✓
+      Seed 2023 ✓
+    Test acc — Hard: 0.4182 | Soft: 0.3818
+
+============================================================
+汇总结果 (3×5=15 折, 共 831 个test预测)
+============================================================
+
+★ Hard Voting 总准确率: 0.4826
+              precision    recall  f1-score   support
+
+           心     0.5795    0.6341    0.6055       276
+           肝     0.4245    0.4839    0.4523        93
+           脾     0.4390    0.3871    0.4114       279
+           肺     0.4045    0.4800    0.4390        75
+           肾     0.4205    0.3426    0.3776       108
+
+    accuracy                         0.4826       831
+   macro avg     0.4536    0.4655    0.4572       831
+weighted avg     0.4785    0.4826    0.4786       831
+
+混淆矩阵 (Hard):
+       心    肝    脾    肺    肾
+  心  175    8   66   10   17
+  肝    6   45   20   12   10
+  脾   94   30  108   25   22
+  肺    3    7   27   36    2
+  肾   24   16   25    6   37
+
+★ Soft Voting 总准确率: 0.4801
+              precision    recall  f1-score   support
+
+           心     0.5944    0.6159    0.6050       276
+           肝     0.4314    0.4731    0.4513        93
+           脾     0.4190    0.3799    0.3985       279
+           肺     0.3889    0.4667    0.4242        75
+           肾     0.4400    0.4074    0.4231       108
+
+    accuracy                         0.4801       831
+   macro avg     0.4547    0.4686    0.4604       831
+weighted avg     0.4786    0.4801    0.4785       831
+
+混淆矩阵 (Soft):
+       心    肝    脾    肺    肾
+  心  170    7   74    9   16
+  肝    6   44   19   13   11
+  脾   87   33  106   27   26
+  肺    2    6   29   35    3
+  肾   21   12   25    6   44
+
+============================================================
+全量训练最终模型(所有数据, 不做验证, 用于部署)
+============================================================
+  已保存: /root/autodl-tmp/Shen/attn_honest/model_attn_honest_42.pth
+  已保存: /root/autodl-tmp/Shen/attn_honest/model_attn_honest_123.pth
+  已保存: /root/autodl-tmp/Shen/attn_honest/model_attn_honest_456.pth
+  已保存: /root/autodl-tmp/Shen/attn_honest/model_attn_honest_789.pth
+  已保存: /root/autodl-tmp/Shen/attn_honest/model_attn_honest_2023.pth
+
+结果已保存: /root/autodl-tmp/Shen/attn_honest/results.txt
+完成!

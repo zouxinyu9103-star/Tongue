@@ -1,0 +1,10 @@
+/root/miniconda3/lib/python3.10/site-packages/requests/__init__.py:109: RequestsDependencyWarning: urllib3 (1.26.13) or chardet (7.4.3)/charset_normalizer (2.0.4) doesn't match a supported version!
+  warnings.warn(
+集成学习: 训练5个模型
+数据: 276张
+
+训练模型 1/5 (seed=42)
+  Seed42 Fold1: 0.6964
+  Seed42 Fold2: 0.6727
+  Seed42 Fold3: 0.7091
+  Seed42 Fold4: 0.7091
